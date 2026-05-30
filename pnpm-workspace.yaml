@@ -1,0 +1,7 @@
+# Path: /pnpm-workspace.yaml
+# Purpose: Defines the workspaces for apps and shared packages in the monorepo
+# Last Modified: 2026-05-30
+
+packages:
+  - 'apps/*'
+  - 'packages/*'

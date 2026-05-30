@@ -1,0 +1,41 @@
+# Path: /.gitignore
+# Purpose: Prevent sensitive and auto-generated files from entering version control
+# Last Modified: 2026-05-30
+
+# Dependencies
+node_modules/
+
+# Build Outputs
+dist/
+build/
+release/
+dist-electron/
+
+# Environment Variables (NEVER commit these)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.local
+
+# Monorepo / Turborepo
+.turbo/
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
