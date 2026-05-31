@@ -1,0 +1,8 @@
+-- CreateTable
+CREATE TABLE "Order" (
+    "id" TEXT NOT NULL PRIMARY KEY,
+    "tableNumber" INTEGER NOT NULL,
+    "item" TEXT NOT NULL,
+    "status" TEXT NOT NULL DEFAULT 'DISPATCHED_TO_KITCHEN',
+    "timestamp" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

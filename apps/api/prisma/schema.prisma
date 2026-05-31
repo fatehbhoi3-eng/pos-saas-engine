@@ -1,0 +1,16 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Order {
+  id          String   @id @default(uuid())
+  tableNumber Int
+  item        String
+  status      String   @default("DISPATCHED_TO_KITCHEN")
+  timestamp   DateTime @default(now())
+}
